@@ -1,0 +1,43 @@
+Linux local checks. Swift and Xcode tests NOT RUN.
+cc (Debian 14.2.0-19) 14.2.0
+Python 3.12.16
+PASS: geometry validation, openings, duplicates, immutability and 500 answer combinations + invalid input.
+PASS: 3,600 rotated, translated and reordered rectangles, finite T junctions, competing labels, duplicates, interior stubs, exterior pins and gaps.
+test_archive_metadata_and_one_selected_piece (__main__.ReplayTests.test_archive_metadata_and_one_selected_piece) ... ok
+test_curves_outliers_and_inferred_edges_stay_out (__main__.ReplayTests.test_curves_outliers_and_inferred_edges_stay_out) ... ok
+test_duplicate_and_invalid_archives_fail_closed (__main__.ReplayTests.test_duplicate_and_invalid_archives_fail_closed) ... ok
+test_explicit_piece_and_local_story_required (__main__.ReplayTests.test_explicit_piece_and_local_story_required) ... ok
+test_no_wall_no_export (__main__.ReplayTests.test_no_wall_no_export) ... ok
+test_output_is_never_overwritten (__main__.ReplayTests.test_output_is_never_overwritten) ... ok
+test_oversized_group_rejected_without_truncation (__main__.ReplayTests.test_oversized_group_rejected_without_truncation) ... ok
+test_unknown_local_story_never_becomes_ground (__main__.ReplayTests.test_unknown_local_story_never_becomes_ground) ... ok
+test_window_retains_offset_and_unknown_confidence (__main__.ReplayTests.test_window_retains_offset_and_unknown_confidence) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.053s
+
+OK
+PASS: 5 separate columns, full labels, 15% allowance over reference font widths.
+PASS: parsed OpenStep project, scheme, plist, RGB icon and asset metadata.
+PASS: 26 app sources, 5 test sources, exact memberships and test-host dependency.
+PASS: rough Swift delimiter / conditional-directive check. XCTest methods found: 32 (not executed).
+Passed. 3 packages, 7 independent exports, 213 observations, 0 rejected, 6 irregular profiles.
+Geometry extraction only. No spatial, label or measurement accuracy was tested.
+Part 1: 10 walls; 10 isolated endpoints; 0 possible duplicate pairs
+Part 2: 31 walls; 4 isolated endpoints; 0 possible duplicate pairs
+Part 3: 7 walls; 6 isolated endpoints; 0 possible duplicate pairs
+Part 4: 43 walls; 10 isolated endpoints; 0 possible duplicate pairs
+Part 5: 42 walls; 4 isolated endpoints; 0 possible duplicate pairs
+Part 6: 15 walls; 5 isolated endpoints; 0 possible duplicate pairs
+Part 7: 7 walls; 2 isolated endpoints; 0 possible duplicate pairs
+PASS: 213 observed segments passed native validation, 155 walls checked for gaps and duplicates without mutation.
+Separate C runs with undefined behaviour sanitizer
+PASS: geometry validation, openings, duplicates, immutability and 500 answer combinations + invalid input.
+PASS: 3,600 rotated, translated and reordered rectangles, finite T junctions, competing labels, duplicates, interior stubs, exterior pins and gaps.
+Bundled synthetic video
+codec_name=h264
+width=320
+height=192
+duration=12.000000
+nb_frames=120
+rotation=90

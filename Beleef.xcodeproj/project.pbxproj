@@ -1,0 +1,597 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0325BA90E479E510A76614EA /* ProjectScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4A599A4F17432991ABF701 /* ProjectScreen.swift */; };
+		0E2305A5FC1F3098A15301D9 /* ClipReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F08AAEEA652984914E6781F6 /* ClipReviewView.swift */; };
+		29286D02534DC78B8D146B2D /* PhotoMatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = E72D00239343DC793ED68A6B /* PhotoMatch.swift */; };
+		2CDA88F49532AD53BC50F19D /* FieldRules.c in Sources */ = {isa = PBXBuildFile; fileRef = CCE78B6D9472146DAECD1580 /* FieldRules.c */; };
+		35DC831B135CB267C85AAD41 /* InspectionMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7479E47DA0CD605E23EA0824 /* InspectionMedia.swift */; };
+		3A3E13820FAD34E73B7D2FA3 /* PhotoMatchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75FE811DB36B218CAC86F18C /* PhotoMatchTests.swift */; };
+		3EE127CBED841584EE4C4AEA /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = E32D958E751A7F358E6EA13C /* Components.swift */; };
+		4C17C702B8AC792EB414E36B /* ClipTimes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 950D12B3CD4A17A8DF7C6F42 /* ClipTimes.swift */; };
+		4FD997384FE55F92A75294B4 /* RoomProjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12F6C913503BD1C3344A304F /* RoomProjection.swift */; };
+		55A0BAD16C7AFEF5B0460780 /* BeleefApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9B2439BB51DBE34449398F1 /* BeleefApp.swift */; };
+		61785F28FA069C0BC4FC0672 /* SurveyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C5182C580C4AA979BCD6F37 /* SurveyTests.swift */; };
+		66320AE46B422C983F18DE02 /* ClipImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBCC687B622B0E61DA130DC3 /* ClipImportTests.swift */; };
+		6B8FDB32E26AB381AAAE15D4 /* CaptureScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA97EFB0383C8966AEAD918A /* CaptureScreen.swift */; };
+		6F3653E76C62D055E0BD7111 /* MoveEvidence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B9BD4D3AEF34D3D5D9CA0F2 /* MoveEvidence.swift */; };
+		70751715859C0942001FE23F /* ClipReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C728FE7536D13BBA22B164E /* ClipReader.swift */; };
+		719CC98E74C019A17E3EC7C3 /* RoomInspectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002727D07CE9D9D60416417E /* RoomInspectionView.swift */; };
+		79584C91DD672E6563E6F68A /* PlanPainter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8CA683A5A36A31439C8A7D6 /* PlanPainter.swift */; };
+		7D592CB7628191D4803F3A95 /* Clip12.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 2E94E6146435C140496E77D2 /* Clip12.mp4 */; };
+		86404E8949CAB95EC4B0443D /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD325C66591148B7BECA8F6E /* Palette.swift */; };
+		8C2786802A7FAFED8E38A51E /* FieldWorkflow.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFE0B0FCFB5EF7744DB5EC7A /* FieldWorkflow.swift */; };
+		8E73080A5908EB9F2FC74DC6 /* FieldPDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDD497928D0F4BB9178232A1 /* FieldPDF.swift */; };
+		8FFD70B2C555080D6EBC8E33 /* PlanViewport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4633D529B433BA12F4667A3 /* PlanViewport.swift */; };
+		97D56E88739DC5F894E1A486 /* FloorWalk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E31E969BE486B9375FB2007 /* FloorWalk.swift */; };
+		9DE297C842BAC45C6C634B7A /* LevelPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70E61D9AD4871B5B68D2366 /* LevelPlanView.swift */; };
+		9ECE499AA5D63F364E9B152B /* LevelWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = D050BCA26A9482124A270D8B /* LevelWorkspace.swift */; };
+		AB20EF50BC8424BDA4C0906B /* PhotoSuggestions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA45DAF246D76EF06F2A4D6 /* PhotoSuggestions.swift */; };
+		B5EB0E44F72C908561C8C42C /* PhotoEvidence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 177DE600D610C38330E263CF /* PhotoEvidence.swift */; };
+		BE6726F66E98CDD34E8CC1F4 /* BeleefDeviceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC30ED5AD90FE6331B92F03C /* BeleefDeviceTests.swift */; };
+		C9CECA881D14B8C92E804322 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A4117950DFEC3E945F64B0C5 /* Assets.xcassets */; };
+		D4D7FDF485745F1D27CA9D89 /* ClipTimesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79FA00363D5F63EDAA37FF81 /* ClipTimesTests.swift */; };
+		F06CAF1BC9BCCD54D89D9093 /* Survey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 614F7F22A763C933BC1D1E37 /* Survey.swift */; };
+		F2F77ECD2F00C0573A8154DB /* SurveyVault.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5DF056678638A4CB27E03EA /* SurveyVault.swift */; };
+		FDF65814D636BB54E04762DD /* Forms.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2B64D099E1621AB81E14D91 /* Forms.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5E8DFD2A529C4280E56101F2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EA8EB3444850AE884DE3A2A1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC9C08F24CDF4234E9BD8ECD;
+			remoteInfo = Beleef;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		002727D07CE9D9D60416417E /* RoomInspectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RoomInspectionView.swift; path = Beleef/Inspection/RoomInspectionView.swift; sourceTree = "<group>"; };
+		08B41E2E10B5D4EAFF6D589B /* Beleef.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Beleef.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0B9BD4D3AEF34D3D5D9CA0F2 /* MoveEvidence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MoveEvidence.swift; path = Beleef/App/MoveEvidence.swift; sourceTree = "<group>"; };
+		12F6C913503BD1C3344A304F /* RoomProjection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RoomProjection.swift; path = Beleef/Capture/RoomProjection.swift; sourceTree = "<group>"; };
+		177DE600D610C38330E263CF /* PhotoEvidence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoEvidence.swift; path = Beleef/Inspection/PhotoEvidence.swift; sourceTree = "<group>"; };
+		2E31E969BE486B9375FB2007 /* FloorWalk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FloorWalk.swift; path = Beleef/Capture/FloorWalk.swift; sourceTree = "<group>"; };
+		2E94E6146435C140496E77D2 /* Clip12.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; name = Clip12.mp4; path = DeviceTests/Clip12.mp4; sourceTree = "<group>"; };
+		3C5182C580C4AA979BCD6F37 /* SurveyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SurveyTests.swift; path = Tests/SurveyTests.swift; sourceTree = "<group>"; };
+		3C728FE7536D13BBA22B164E /* ClipReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ClipReader.swift; path = Beleef/Video/ClipReader.swift; sourceTree = "<group>"; };
+		54D1326294DECF345A2352BB /* BeleefTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BeleefTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		614F7F22A763C933BC1D1E37 /* Survey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Survey.swift; path = Beleef/Core/Survey.swift; sourceTree = "<group>"; };
+		7479E47DA0CD605E23EA0824 /* InspectionMedia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InspectionMedia.swift; path = Beleef/Inspection/InspectionMedia.swift; sourceTree = "<group>"; };
+		754CFCF6B0EB877EA700EFE5 /* FieldRules.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = FieldRules.h; path = Beleef/Rules/include/FieldRules.h; sourceTree = "<group>"; };
+		75FE811DB36B218CAC86F18C /* PhotoMatchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoMatchTests.swift; path = Tests/PhotoMatchTests.swift; sourceTree = "<group>"; };
+		79FA00363D5F63EDAA37FF81 /* ClipTimesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ClipTimesTests.swift; path = Tests/ClipTimesTests.swift; sourceTree = "<group>"; };
+		7E4A599A4F17432991ABF701 /* ProjectScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProjectScreen.swift; path = Beleef/App/ProjectScreen.swift; sourceTree = "<group>"; };
+		847992A585A397A9EC18F7A3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Beleef/Info.plist; sourceTree = "<group>"; };
+		8DA45DAF246D76EF06F2A4D6 /* PhotoSuggestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoSuggestions.swift; path = Beleef/Inspection/PhotoSuggestions.swift; sourceTree = "<group>"; };
+		950D12B3CD4A17A8DF7C6F42 /* ClipTimes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ClipTimes.swift; path = Beleef/Core/ClipTimes.swift; sourceTree = "<group>"; };
+		A4117950DFEC3E945F64B0C5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Beleef/Assets.xcassets; sourceTree = "<group>"; };
+		A4633D529B433BA12F4667A3 /* PlanViewport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlanViewport.swift; path = Beleef/Plan/PlanViewport.swift; sourceTree = "<group>"; };
+		AFE0B0FCFB5EF7744DB5EC7A /* FieldWorkflow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FieldWorkflow.swift; path = Beleef/Core/FieldWorkflow.swift; sourceTree = "<group>"; };
+		B5DF056678638A4CB27E03EA /* SurveyVault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SurveyVault.swift; path = Beleef/Storage/SurveyVault.swift; sourceTree = "<group>"; };
+		B8CA683A5A36A31439C8A7D6 /* PlanPainter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlanPainter.swift; path = Beleef/Plan/PlanPainter.swift; sourceTree = "<group>"; };
+		C70E61D9AD4871B5B68D2366 /* LevelPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LevelPlanView.swift; path = Beleef/Plan/LevelPlanView.swift; sourceTree = "<group>"; };
+		CCE78B6D9472146DAECD1580 /* FieldRules.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = FieldRules.c; path = Beleef/Rules/FieldRules.c; sourceTree = "<group>"; };
+		D050BCA26A9482124A270D8B /* LevelWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LevelWorkspace.swift; path = Beleef/App/LevelWorkspace.swift; sourceTree = "<group>"; };
+		D2B64D099E1621AB81E14D91 /* Forms.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Forms.swift; path = Beleef/App/Forms.swift; sourceTree = "<group>"; };
+		D9B2439BB51DBE34449398F1 /* BeleefApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BeleefApp.swift; path = Beleef/App/BeleefApp.swift; sourceTree = "<group>"; };
+		DD325C66591148B7BECA8F6E /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Palette.swift; path = Beleef/Design/Palette.swift; sourceTree = "<group>"; };
+		E32D958E751A7F358E6EA13C /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Components.swift; path = Beleef/Design/Components.swift; sourceTree = "<group>"; };
+		E72D00239343DC793ED68A6B /* PhotoMatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoMatch.swift; path = Beleef/Core/PhotoMatch.swift; sourceTree = "<group>"; };
+		EA97EFB0383C8966AEAD918A /* CaptureScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CaptureScreen.swift; path = Beleef/Capture/CaptureScreen.swift; sourceTree = "<group>"; };
+		EC30ED5AD90FE6331B92F03C /* BeleefDeviceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BeleefDeviceTests.swift; path = DeviceTests/BeleefDeviceTests.swift; sourceTree = "<group>"; };
+		EDD497928D0F4BB9178232A1 /* FieldPDF.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FieldPDF.swift; path = Beleef/Export/FieldPDF.swift; sourceTree = "<group>"; };
+		F08AAEEA652984914E6781F6 /* ClipReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ClipReviewView.swift; path = Beleef/Video/ClipReviewView.swift; sourceTree = "<group>"; };
+		FBCC687B622B0E61DA130DC3 /* ClipImportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ClipImportTests.swift; path = DeviceTests/ClipImportTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5D0FBA2ADA9AE2848B47B96D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95165424DC045590966DE1E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2D1D406165AF06AFE3D3C548 /* Rules */ = {
+			isa = PBXGroup;
+			children = (
+				CCE78B6D9472146DAECD1580 /* FieldRules.c */,
+				754CFCF6B0EB877EA700EFE5 /* FieldRules.h */,
+			);
+			name = Rules;
+			sourceTree = "<group>";
+		};
+		324BC8BFC7D245859DE0CCC5 = {
+			isa = PBXGroup;
+			children = (
+				959EDDD47881557E916B9F55 /* Beleef */,
+				8B70EF35BD10C3D0BF943229 /* Tests */,
+				B38249742CA4FB0B114A63B2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4207D5C38382C078C2E34689 /* Plan */ = {
+			isa = PBXGroup;
+			children = (
+				C70E61D9AD4871B5B68D2366 /* LevelPlanView.swift */,
+				B8CA683A5A36A31439C8A7D6 /* PlanPainter.swift */,
+				A4633D529B433BA12F4667A3 /* PlanViewport.swift */,
+			);
+			name = Plan;
+			sourceTree = "<group>";
+		};
+		446039001AECE199D760CDF7 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				E32D958E751A7F358E6EA13C /* Components.swift */,
+				DD325C66591148B7BECA8F6E /* Palette.swift */,
+			);
+			name = Design;
+			sourceTree = "<group>";
+		};
+		508D786B9C461ACA4B98089E /* Video */ = {
+			isa = PBXGroup;
+			children = (
+				3C728FE7536D13BBA22B164E /* ClipReader.swift */,
+				F08AAEEA652984914E6781F6 /* ClipReviewView.swift */,
+			);
+			name = Video;
+			sourceTree = "<group>";
+		};
+		71B8ECD11F7AFCF0EE33FAD2 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				950D12B3CD4A17A8DF7C6F42 /* ClipTimes.swift */,
+				AFE0B0FCFB5EF7744DB5EC7A /* FieldWorkflow.swift */,
+				E72D00239343DC793ED68A6B /* PhotoMatch.swift */,
+				614F7F22A763C933BC1D1E37 /* Survey.swift */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		73F61A3334894B750D691C90 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D9B2439BB51DBE34449398F1 /* BeleefApp.swift */,
+				D2B64D099E1621AB81E14D91 /* Forms.swift */,
+				D050BCA26A9482124A270D8B /* LevelWorkspace.swift */,
+				0B9BD4D3AEF34D3D5D9CA0F2 /* MoveEvidence.swift */,
+				7E4A599A4F17432991ABF701 /* ProjectScreen.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		8B70EF35BD10C3D0BF943229 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				79FA00363D5F63EDAA37FF81 /* ClipTimesTests.swift */,
+				75FE811DB36B218CAC86F18C /* PhotoMatchTests.swift */,
+				3C5182C580C4AA979BCD6F37 /* SurveyTests.swift */,
+				EC30ED5AD90FE6331B92F03C /* BeleefDeviceTests.swift */,
+				FBCC687B622B0E61DA130DC3 /* ClipImportTests.swift */,
+				2E94E6146435C140496E77D2 /* Clip12.mp4 */,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+		918B81B1B891250EC4DDBB88 /* Inspection */ = {
+			isa = PBXGroup;
+			children = (
+				7479E47DA0CD605E23EA0824 /* InspectionMedia.swift */,
+				177DE600D610C38330E263CF /* PhotoEvidence.swift */,
+				8DA45DAF246D76EF06F2A4D6 /* PhotoSuggestions.swift */,
+				002727D07CE9D9D60416417E /* RoomInspectionView.swift */,
+			);
+			name = Inspection;
+			sourceTree = "<group>";
+		};
+		959EDDD47881557E916B9F55 /* Beleef */ = {
+			isa = PBXGroup;
+			children = (
+				73F61A3334894B750D691C90 /* App */,
+				ECE820394EEA6545E2818844 /* Capture */,
+				71B8ECD11F7AFCF0EE33FAD2 /* Core */,
+				446039001AECE199D760CDF7 /* Design */,
+				9B513E19597ECC049D233F88 /* Export */,
+				918B81B1B891250EC4DDBB88 /* Inspection */,
+				4207D5C38382C078C2E34689 /* Plan */,
+				ECAC3F2B5BE5D8DCEA6251D4 /* Storage */,
+				508D786B9C461ACA4B98089E /* Video */,
+				2D1D406165AF06AFE3D3C548 /* Rules */,
+				A4117950DFEC3E945F64B0C5 /* Assets.xcassets */,
+				847992A585A397A9EC18F7A3 /* Info.plist */,
+			);
+			name = Beleef;
+			sourceTree = "<group>";
+		};
+		9B513E19597ECC049D233F88 /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				EDD497928D0F4BB9178232A1 /* FieldPDF.swift */,
+			);
+			name = Export;
+			sourceTree = "<group>";
+		};
+		B38249742CA4FB0B114A63B2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				08B41E2E10B5D4EAFF6D589B /* Beleef.app */,
+				54D1326294DECF345A2352BB /* BeleefTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ECAC3F2B5BE5D8DCEA6251D4 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				B5DF056678638A4CB27E03EA /* SurveyVault.swift */,
+			);
+			name = Storage;
+			sourceTree = "<group>";
+		};
+		ECE820394EEA6545E2818844 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				EA97EFB0383C8966AEAD918A /* CaptureScreen.swift */,
+				2E31E969BE486B9375FB2007 /* FloorWalk.swift */,
+				12F6C913503BD1C3344A304F /* RoomProjection.swift */,
+			);
+			name = Capture;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3EA291DAD65B280EC836E69C /* BeleefTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1394D22072900D22A1B9D43 /* Build configuration list for PBXNativeTarget "BeleefTests" */;
+			buildPhases = (
+				D1CCD170F5C48271F27567DD /* Sources */,
+				5D0FBA2ADA9AE2848B47B96D /* Frameworks */,
+				9B7F7FA0C8AFFCB042D00FCD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BC99016C2982899D4D3E6AA7 /* PBXTargetDependency */,
+			);
+			name = BeleefTests;
+			productName = BeleefTests;
+			productReference = 54D1326294DECF345A2352BB /* BeleefTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DC9C08F24CDF4234E9BD8ECD /* Beleef */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C797B4E141EC270C2BDC6E9 /* Build configuration list for PBXNativeTarget "Beleef" */;
+			buildPhases = (
+				863C9BC781B209CE133CDD8E /* Sources */,
+				95165424DC045590966DE1E8 /* Frameworks */,
+				462EDEE0AF8D95AFDC2015F3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Beleef;
+			productName = Beleef;
+			productReference = 08B41E2E10B5D4EAFF6D589B /* Beleef.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EA8EB3444850AE884DE3A2A1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3EA291DAD65B280EC836E69C = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = DC9C08F24CDF4234E9BD8ECD;
+					};
+					DC9C08F24CDF4234E9BD8ECD = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 1EAAC9A509B7029E2B508957 /* Build configuration list for PBXProject "Beleef" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 324BC8BFC7D245859DE0CCC5;
+			productRefGroup = B38249742CA4FB0B114A63B2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DC9C08F24CDF4234E9BD8ECD /* Beleef */,
+				3EA291DAD65B280EC836E69C /* BeleefTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		462EDEE0AF8D95AFDC2015F3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9CECA881D14B8C92E804322 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9B7F7FA0C8AFFCB042D00FCD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D592CB7628191D4803F3A95 /* Clip12.mp4 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		863C9BC781B209CE133CDD8E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55A0BAD16C7AFEF5B0460780 /* BeleefApp.swift in Sources */,
+				FDF65814D636BB54E04762DD /* Forms.swift in Sources */,
+				9ECE499AA5D63F364E9B152B /* LevelWorkspace.swift in Sources */,
+				6F3653E76C62D055E0BD7111 /* MoveEvidence.swift in Sources */,
+				0325BA90E479E510A76614EA /* ProjectScreen.swift in Sources */,
+				6B8FDB32E26AB381AAAE15D4 /* CaptureScreen.swift in Sources */,
+				97D56E88739DC5F894E1A486 /* FloorWalk.swift in Sources */,
+				4FD997384FE55F92A75294B4 /* RoomProjection.swift in Sources */,
+				4C17C702B8AC792EB414E36B /* ClipTimes.swift in Sources */,
+				8C2786802A7FAFED8E38A51E /* FieldWorkflow.swift in Sources */,
+				29286D02534DC78B8D146B2D /* PhotoMatch.swift in Sources */,
+				F06CAF1BC9BCCD54D89D9093 /* Survey.swift in Sources */,
+				3EE127CBED841584EE4C4AEA /* Components.swift in Sources */,
+				86404E8949CAB95EC4B0443D /* Palette.swift in Sources */,
+				8E73080A5908EB9F2FC74DC6 /* FieldPDF.swift in Sources */,
+				35DC831B135CB267C85AAD41 /* InspectionMedia.swift in Sources */,
+				B5EB0E44F72C908561C8C42C /* PhotoEvidence.swift in Sources */,
+				AB20EF50BC8424BDA4C0906B /* PhotoSuggestions.swift in Sources */,
+				719CC98E74C019A17E3EC7C3 /* RoomInspectionView.swift in Sources */,
+				9DE297C842BAC45C6C634B7A /* LevelPlanView.swift in Sources */,
+				79584C91DD672E6563E6F68A /* PlanPainter.swift in Sources */,
+				8FFD70B2C555080D6EBC8E33 /* PlanViewport.swift in Sources */,
+				F2F77ECD2F00C0573A8154DB /* SurveyVault.swift in Sources */,
+				70751715859C0942001FE23F /* ClipReader.swift in Sources */,
+				0E2305A5FC1F3098A15301D9 /* ClipReviewView.swift in Sources */,
+				2CDA88F49532AD53BC50F19D /* FieldRules.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1CCD170F5C48271F27567DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4D7FDF485745F1D27CA9D89 /* ClipTimesTests.swift in Sources */,
+				3A3E13820FAD34E73B7D2FA3 /* PhotoMatchTests.swift in Sources */,
+				61785F28FA069C0BC4FC0672 /* SurveyTests.swift in Sources */,
+				BE6726F66E98CDD34E8CC1F4 /* BeleefDeviceTests.swift in Sources */,
+				66320AE46B422C983F18DE02 /* ClipImportTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BC99016C2982899D4D3E6AA7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DC9C08F24CDF4234E9BD8ECD /* Beleef */;
+			targetProxy = 5E8DFD2A529C4280E56101F2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		13B1003A60A38D1DADE07090 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BeleefFresh.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = Beleef/Rules/include/FieldRules.h;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Beleef.app/Beleef";
+			};
+			name = Release;
+		};
+		16F6278D17EF801ABB605893 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BeleefFresh.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = Beleef/Rules/include/FieldRules.h;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Beleef.app/Beleef";
+			};
+			name = Debug;
+		};
+		2412238480EF5B4D795B62F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 5TF6MCNYB2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Beleef/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.belief.floorplans;
+				PRODUCT_MODULE_NAME = Beleef;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = Beleef/Rules/include/FieldRules.h;
+			};
+			name = Release;
+		};
+		A6E7185C65DDC8F812CF5F57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 5TF6MCNYB2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Beleef/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.belief.floorplans;
+				PRODUCT_MODULE_NAME = Beleef;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = Beleef/Rules/include/FieldRules.h;
+			};
+			name = Debug;
+		};
+		BBBB9C07A25F85B9DB6C4658 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Beleef/Rules/include",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		ECFF62A069A9708A77D21B7D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Beleef/Rules/include",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1EAAC9A509B7029E2B508957 /* Build configuration list for PBXProject "Beleef" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBBB9C07A25F85B9DB6C4658 /* Debug */,
+				ECFF62A069A9708A77D21B7D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6C797B4E141EC270C2BDC6E9 /* Build configuration list for PBXNativeTarget "Beleef" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6E7185C65DDC8F812CF5F57 /* Debug */,
+				2412238480EF5B4D795B62F6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D1394D22072900D22A1B9D43 /* Build configuration list for PBXNativeTarget "BeleefTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16F6278D17EF801ABB605893 /* Debug */,
+				13B1003A60A38D1DADE07090 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EA8EB3444850AE884DE3A2A1 /* Project object */;
+}
